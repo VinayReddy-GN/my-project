@@ -1,0 +1,29 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="anyio" />
+          <option value="click" />
+          <option value="contourpy" />
+          <option value="fastapi" />
+          <option value="ipython" />
+          <option value="ipython_pygments_lexers" />
+          <option value="jedi" />
+          <option value="Jinja2" />
+          <option value="matplotlib" />
+          <option value="matplotlib-inline" />
+          <option value="pandas" />
+          <option value="pandas-stubs" />
+          <option value="pydantic" />
+          <option value="pyvis" />
+          <option value="scikit-learn" />
+          <option value="seaborn" />
+          <option value="starlette" />
+          <option value="uvicorn" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
